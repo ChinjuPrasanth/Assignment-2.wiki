@@ -18,26 +18,31 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 * XML is a software program- and hardware-independent tool for carrying data.
 
 ## **Difference between XML and HTML**
-1. XML was designed to store information and its gives importance to the storage of data.
-1. HTML was designed to display data, it mainly focus on the appearance of data.
-1. HTML is about displaying information, while XML is about carrying information.
 
-****Sample XML code****
+HTML|XML
+---|---|
+HTML stands for Hyper Text Markup Language |XML stands for Extensible Markup Language
+It is static and not case sensitive| It is dynamic and case sensitive.
+HTML can ignore small errors|XML does not allow errors.
+Pre-defined tags are used|User-defined tags are used.
+It does not carry data, it just display it|It carries data to and from the database.
+There are limited number of tags in HTML|Any number of tags can be used, its extensible.
+
+## Sample XML code
 
 ![Sample XML code](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/sample%20xml%20code.jpg)
 
-**Sample Output for XML code**   
+## Sample Output for XML code 
 
-![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20xml%20code.jpg)                                           
-                                   
-****Example for HTML Code****
+![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20xml%20code.jpg)    
+                                                                        
+## Sample HTML Code
 
 ![Sample HTML code](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/sample%20html%20code.jpg)
 
-**Sample Output for HTML code**  
+## Sample Output for HTML code  
 
-
-
+![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20html%20code.jpg)
 
 
 
