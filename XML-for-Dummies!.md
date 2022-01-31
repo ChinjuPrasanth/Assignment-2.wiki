@@ -22,3 +22,30 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 1. HTML was designed to display data, it mainly focus on the appearance of data.
 1. HTML is about displaying information, while XML is about carrying information.
 
+**Example for XML Tags ** 
+
+<?xml version="1.0">
+<contactinfo>
+ <address category="Staff">
+ <name>Alvin</name>
+ <college>New Horizon</college>
+ <mobile>4545678901</mobile>
+</address>
+</contactinfo>                                                      
+                                   
+**Example for HTML Tags**
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML tutorial</title>
+</head>
+<body>
+  <h1>For Beginners</h1>
+<p>HTML stands for Hyper Text Markup Language</p>
+</body>
+</html>
+  
+
+                                                    
+
