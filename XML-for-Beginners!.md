@@ -52,7 +52,15 @@ _The above image represents as follows:_
 1. An XML tree begins with **root elements** and branches from the root to **child elements.**
 1. All elements can have **sub elements.**
 
+![Element trees](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/child.jpg)
 
+_The above code describes as below:_
+
+* The terms parent, child, and sibling are used to describe the relationships between elements.
+* Parents have children. Children have parents. 
+* Siblings are children on the same level (brothers and sisters).
+
+[Back to top](https://github.com/ChinjuPrasanth/Assignment-2/wiki/XML-for-Beginners%21/_edit)
 
 
                                                     
