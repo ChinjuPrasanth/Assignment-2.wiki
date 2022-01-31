@@ -46,6 +46,12 @@ In HTML, closing tags are not necessary.|In XML, closing tags are necessary.
 ![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20html%20code.jpg)
 
 # XML Tree Structure
+![XML Tree Structure](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/xml%20tree%20structure.jpg)
+_The above image represents as follows:_
+1. XML documents are created as **element trees.**
+1. An XML tree begins with **root elements** and branches from the root to **child elements.**
+1. All elements can have **sub elements.**
+
 
 
 
