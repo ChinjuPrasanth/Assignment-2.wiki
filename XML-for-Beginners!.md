@@ -30,7 +30,13 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 
 ![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20xml%20code.jpg)                                           
                                    
-****Example for HTML Tags****
+****Example for HTML Code****
+
+![Sample HTML code](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/sample%20html%20code.jpg)
+
+**Sample Output for HTML code**  
+
+
 
 
 
