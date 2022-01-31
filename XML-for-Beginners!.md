@@ -60,7 +60,7 @@ _The above code describes as below:_
 * Parents have children. Children have parents. 
 * Siblings are children on the same level (brothers and sisters).
 
-[Back to top](https://github.com/ChinjuPrasanth/Assignment-2/wiki/XML-for-Beginners%21/_edit)
+# Common XML Syntax
 
 
                                                     
