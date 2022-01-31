@@ -22,11 +22,12 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 HTML|XML
 ---|---|
 HTML stands for Hyper Text Markup Language |XML stands for Extensible Markup Language
-It is static and not case sensitive| It is dynamic and case sensitive.
-HTML can ignore small errors|XML does not allow errors.
-Pre-defined tags are used|User-defined tags are used.
-It does not carry data, it just display it|It carries data to and from the database.
-There are limited number of tags in HTML|Any number of tags can be used, its extensible.
+It is static and not case sensitive.| It is dynamic and case sensitive.
+HTML can ignore small errors.|XML does not allow errors.
+Pre-defined tags are used.|User-defined tags are used.
+It does not carry data, it just display it.|It carries data to and from the database.
+There are limited number of tags in HTML.|Any number of tags can be used, its extensible.
+In HTML, closing tags are not necessary.|In XML, closing tags are necessary.
 
 ## Sample XML code
 
@@ -44,6 +45,7 @@ There are limited number of tags in HTML|Any number of tags can be used, its ext
 
 ![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20html%20code.jpg)
 
+# XML Tree Structure
 
 
 
