@@ -28,9 +28,11 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 
 **Sample Output for XML code**   
 
-                                           
+![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20xml%20code.jpg)                                           
                                    
 ****Example for HTML Tags****
+
+
 
 
 
