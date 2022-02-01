@@ -12,10 +12,22 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 
 # **Introduction to XML**
 * XML stands for Extensible Markup Language similar to HTML.
-* XML was designed to describe data, not to display data.
-* In XML, the tags are not pre-defined, user has to define their own tags.
-* It's important to understand that XML is not a replacement for HTML, XML is a compliment to HTML.
-* XML is a software program- and hardware-independent tool for carrying data.
+* XML was designed to store and transport data.
+* The XML was designed to be both human-and machine-readable.
+* XML tags identify the data and are used to store and organize the data, rather than specifying how to display it like HTML tags, which are used to display data.
+
+**Three important characteristics of XML are:**
+1. **XML is extensible**- It allows to create self-descriptive tag, or language, that suits to the application.
+1. **XML carries the data, does not present it**- It allows to store the data irrespective of how it will be presented.
+1. **XML is public standard**- XML was developed by an organization called the W3C and is available as an open standard.
+
+## XML Usage
+1. XML can work behind the scene to simplify the creation of HTML documents for large web sites.
+1. It can be used to exchange the information between organizations and systems.
+1. It can be used for offloading and reloading of databases.
+1. XML can be used to store and arrange the data, which can customize your data handling needs.
+1. XML can easily be merged with style sheets to create almost any desired output.
+1. Virtually, any type of data can be expressed as an XML document.
 
 ## **Difference between XML and HTML**
 
@@ -87,6 +99,7 @@ UTF-8 is the default encoding in XML.
 1. To discuss XML syntax rule which is used while writing an XML document or an XML application. 
 1. It is a very simple and straight forward to learn and code.
 
+
 ## Syntax rules for XML declaration or XML Prolog:
 
 Below is the explanation of each point:
@@ -145,6 +158,10 @@ _XML specification defines five predefined entities represent special characters
 Character|Entity|Unicode|Description|Standard
 ---|---|---|---|---
 "|`&quot;`|U+0022 (34)|Double quotation|XML 1.0
+'|`&apos;`|U+0027 (39)|Apostrophe (Single quotation)|XML 1.0
+&|`&apos;`|U+0026 (38)|ampersand sign|XML 1.0
+<|`&lt;`|U+003C (60)|less than|XML 1.0
+`>`|`&gt;`|U+003E (62)|greater than|XML 1.0
 
 
 
