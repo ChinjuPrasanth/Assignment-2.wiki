@@ -96,8 +96,10 @@ UTF-8 is the default encoding in XML.
 
 # Common XML Syntax
 
-1. To discuss XML syntax rule which is used while writing an XML document or an XML application. 
+1. To discuss about XML syntax rule, which is used while writing an XML document or an XML application. 
 1. It is a very simple and straight forward to learn and code.
+
+![xml syntax](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/XML%20syntax.jpg)
 
 
 ## Syntax rules for XML declaration or XML Prolog:
@@ -111,17 +113,29 @@ Below is the explanation of each point:
 1. The version=”1.0″ is the version of the XML currently used. There are various versions of XML available.
 1. The encoding=”UTF-8″ specifies the character encoding used while writing an XML document, Its default value is “UTF-8”.
 1. This declaration is case sensitive for example **“xml”** should must be in lower case in .
-1. All XML elements must have a **opening tag and a closing tag**. For example, `<p>This is a paragraph</p>`.
-1. XML tags are **case-sensitive**. For Example: The tag `<Hello>` is different from the tag `<hello>`.
+1. **All XML elements must have a **opening tag and a closing tag**. For example, `<p>This is a paragraph</p>`.**
+1. **XML tags are **case-sensitive**. For Example: The tag `<Hello>` is different from the tag `<hello>`.**
+1. **XML attribute values must be quoted**
+`<note date="02/02/2022>`
+`<to>Marry</to>`
+`<from>Genefer</from>`
+</note>
 
 # XML Elements
+
+* An XML element is everything from (including) the element's start tag to (including) the element's end tag.
+_An element can contain:_
+* Text
+* Attributes
+* Other elements
+* or a mix of the above
 
 *  HTML elements may  not be properly nested.
 **For example**: In HTML, the elements may not be nested properly but it will not cause errors.
 
 `<b><i>This is a bold and italic text format</b></i>`
 
-* XML elements must be nested properly.
+* **XML elements must be nested properly.**
 **For example:** `<b><i>This is a bold and italic text format</i></b>`
 
 _From the above example, "Properly nested" simply means that since the `<i>` element is opened inside the `<b>` element, it must be closed inside the `<b>` element itself._
@@ -194,6 +208,169 @@ XML Elements|XML Attributes
 Every document must have a one top level element called root element.| XML element can have attributes for identify elements.
 XML elements are represented by a tags.|XML attribute values must be quoted.
 Element names must be alphabetic or numeric character.| XML standard specifies element may have define multiple attributes along with unique attribute name.
+
+# XML Namespaces
+_XML Namespaces provide a method to avoid element name conflicts._
+
+This XML carries HTML table information|This XML carries information about a table(furniture)
+---|---
+`<table>`|`<table>`
+`<tr>`|`<name>African Coffee Table</name>`
+ `<td>Apples</td>`|`<width>80</width>`
+`</tr>`|`<length>120</length>`
+`</table>`|`</table>`
+
+**The name conflicts can be solved using "prefix"**
+Using prefix h|Using prefix f
+---|---
+<h:table>|<f:table>
+<h:tr>|<f:name>African Coffee Table</f:name>
+<h:td>Apples</h:td>|<f:width>80</f:width>
+</h:tr>|<f:length>120M</f:length>
+<h:/table|<f:/table>
+* When using prefix in XML, a **namespaces** for the prefix must be defined.
+* The namespace can be defined by an **xmlns** attribute in the start tag of an element.
+* _The namespace declaration has the following syntax:_
+1. Elements and attributes name along with namespace have exactly one colon.
+1. Colon before text prefix name and colon after text element or attribute name.
+1. Each and every prefix name is associated with one URI.
+1. Prefix name associated with the same URI are in the same namespace.
+1. Full qualified name including prefix, colon is called the XML qualified name.
+
+xmlns:prefix="URI"
+
+`<h:table xmlns:h="http://www.w3.org/TR/html4/">`
+
+`<h:tr>`
+
+`<h:td>Apples</h:td>`
+
+`<h:td>Bananas</h:td>`
+
+`</h:tr>`
+
+`</h:table>`
+
+`<f:table xmlns:f="https://www.w3schools.com/furniture">`
+
+`<f:name>African Coffee Table</f:name>`
+
+`<f:width>80</f:width>`
+
+`<f:length>120</f:length>`
+
+`</f:table>`
+
+## Uniform Resource Identifier (URI)
+
+* A **Uniform Resource Identifier (URI)** is a string of characters which identifies an **Internet Resource**.
+* The most common **URI** is the **Uniform Resource Locator (URL)** which identifies an **Internet Domain Address**.
+### Namespaces in real use
+* XSLT stands for Extensible Stylesheet Language Transformation.
+* XSLT is a language that can be used to transform XML documents into other formats.
+* The XML document is a document used to transform XML into HTML.
+* The namespace "http://www.w3.org/1999/XSL/Transform" identifies XSLT elements inside an HTML document.
+### xmlns attribute with XML namespaces
+* Specify all XML namespaces within the root element. Specification given for the that element is valid for all element occurring within scope.
+
+_The namespace declaration Syntax: xmlns:prefix_name="URI"._
+
+`<s:student xmlns:s="http://www.way2tutorial.com/some_url1"`
+
+           `xmlns:res="http://www.way2tutorial.com/some_url2">`
+
+  `<r:result>`
+
+    `<r:name>Opal Kole</r:name>`
+
+    `<r:sgpa>8.1</r:sgpa>  `
+
+    `<r:cgpa>8.4</r:cgpa>    `
+
+  `</r:result>`
+
+  `<res:cv>`
+
+    `<res:name>Opal Kole</res:name>  `
+
+    `<res:cgpa>8.4</res:cgpa>    `
+
+  `</res:cv>`
+
+`</s:student>`
+
+# XML Schemas
+1. Just like DTD (Document Type Definition), XML Schema describes the structure of an XML document.
+1. XML Schema Definition (XSD), used to describe and validate the structure and the content of XML data. XML schema defined the elements, attributes and data types.
+1. Schema element supports namespaces.
+1. It is similar to a database schema that describes the data in a database.
+1. An XML document with correct syntax is called "Well Formed".
+1. An XML document validated against an XML schema is both "Well Formed" and "Valid".
+
+_XML Schema is an XML-based alternative to DTD._
+
+`<xs:element name="note">`
+
+`<xs:complexType>`
+
+  `<xs:sequence>`
+
+    `<xs:element name="to" type="xs:string"/>`
+
+    `<xs:element name="from" type="xs:string"/>`
+
+    `<xs:element name="heading" type="xs:string"/>`
+
+    `<xs:element name="body" type="xs:string"/>`
+
+  `</xs:sequence>`
+
+`</xs:complexType>`
+
+`</xs:element>`
+
+The Schema above is interpreted like this:
+
+* `<xs:element name="note">` defines the element called "note"
+* `<xs:complexType>` the "note" element is a complex type
+* `<xs:sequence>` the complex type is a sequence of elements
+* `<xs:element name="to" type="xs:string"> `the element "to" is of type string (text)
+* `<xs:element name="from" type="xs:string">` the element "from" is of type string
+* `<xs:element name="heading" type="xs:string"> `the element "heading" is of type string
+* `<xs:element name="body" type="xs:string">` the element "body" is of type string
+
+## XML Schemas are more powerful than DTD
+* XML schemas are written in XML.
+* They are extensible to additions and they support data types.
+* XML Schemas support namespaces.
+
+Why Use an XML Schema?
+With XML Schema, your XML files can carry a description of its own format.
+
+With XML Schema, independent groups of people can agree on a standard for interchanging data.
+
+With XML Schema, you can verify data.
+
+XML Schemas Support Data Types
+One of the greatest strengths of XML Schemas is the support for data types:
+
+It is easier to describe document content
+It is easier to define restrictions on data
+It is easier to validate the correctness of data
+It is easier to convert data between different data types
+XML Schemas use XML Syntax
+Another great strength about XML Schemas is that they are written in XML:
+
+You don't have to learn a new language
+You can use your XML editor to edit your Schema files
+You can use your XML parser to parse your Schema files
+You can manipulate your Schemas with the XML DOM
+You can transform your Schemas with XSLT
+
+
+
+
+
 
 
 
