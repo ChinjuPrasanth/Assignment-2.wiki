@@ -275,33 +275,35 @@ xmlns:prefix="URI"
 
 _The namespace declaration Syntax: xmlns:prefix_name="URI"._
 
-`<s:student xmlns:s="http://www.way2tutorial.com/some_url1"`
+<s:student xmlns:s="http://www.way2tutorial.com/some_url1"
 
-           `xmlns:res="http://www.way2tutorial.com/some_url2">`
+ xmlns:res="http://www.way2tutorial.com/some_url2">
 
-  `<r:result>`
+  <r:result>
 
-    `<r:name>Opal Kole</r:name>`
+    <r:name>Opal Kole</r:name>
 
-    `<r:sgpa>8.1</r:sgpa>  `
+    <r:sgpa>8.1</r:sgpa>  
 
-    `<r:cgpa>8.4</r:cgpa>    `
+    <r:cgpa>8.4</r:cgpa>    
 
-  `</r:result>`
+  </r:result>
 
-  `<res:cv>`
+  <res:cv>
 
-    `<res:name>Opal Kole</res:name>  `
+    <res:name>Opal Kole</res:name>  
 
-    `<res:cgpa>8.4</res:cgpa>    `
+    <res:cgpa>8.4</res:cgpa>    
 
-  `</res:cv>`
+  </res:cv>
 
-`</s:student>`
+</s:student>
 
 # XML Schemas
+
 1. Just like DTD (Document Type Definition), XML Schema describes the structure of an XML document.
 1. XML Schema Definition (XSD), used to describe and validate the structure and the content of XML data. XML schema defined the elements, attributes and data types.
+
 1. Schema element supports namespaces.
 1. It is similar to a database schema that describes the data in a database.
 1. An XML document with correct syntax is called "Well Formed".
@@ -309,25 +311,25 @@ _The namespace declaration Syntax: xmlns:prefix_name="URI"._
 
 _XML Schema is an XML-based alternative to DTD._
 
-`<xs:element name="note">`
+<xs:element name="note">
 
-`<xs:complexType>`
+<xs:complexType>
 
-  `<xs:sequence>`
+  <xs:sequence>
 
-    `<xs:element name="to" type="xs:string"/>`
+    <xs:element name="to" type="xs:string"/>
 
-    `<xs:element name="from" type="xs:string"/>`
+    <xs:element name="from" type="xs:string"/>
 
-    `<xs:element name="heading" type="xs:string"/>`
+    <xs:element name="heading" type="xs:string"/>
 
-    `<xs:element name="body" type="xs:string"/>`
+    <xs:element name="body" type="xs:string"/>
 
-  `</xs:sequence>`
+  </xs:sequence>
 
-`</xs:complexType>`
+</xs:complexType>
 
-`</xs:element>`
+</xs:element>
 
 The Schema above is interpreted like this:
 
@@ -339,33 +341,34 @@ The Schema above is interpreted like this:
 * `<xs:element name="heading" type="xs:string"> `the element "heading" is of type string
 * `<xs:element name="body" type="xs:string">` the element "body" is of type string
 
-## XML Schemas are more powerful than DTD
+## XML Schemas are more powerful than DTD.
+
 * XML schemas are written in XML.
 * They are extensible to additions and they support data types.
 * XML Schemas support namespaces.
 
-Why Use an XML Schema?
-With XML Schema, your XML files can carry a description of its own format.
+### Why Use an XML Schema?
 
-With XML Schema, independent groups of people can agree on a standard for interchanging data.
+1. With XML Schema, your XML files can carry a description of its own format.
+1. With XML Schema, independent groups of people can agree on a standard for interchanging data.
+1. With XML Schema, you can verify data.
+1. XML Schemas Support Data Types.
 
-With XML Schema, you can verify data.
+_One of the greatest strengths of XML Schemas is the support for data types:_
 
-XML Schemas Support Data Types
-One of the greatest strengths of XML Schemas is the support for data types:
+1. It is easier to describe document content.
+1. It is easier to define restrictions on data.
+1. It is easier to validate the correctness of data.
+1. It is easier to convert data between different data types.
+1. XML Schemas use XML Syntax.
 
-It is easier to describe document content
-It is easier to define restrictions on data
-It is easier to validate the correctness of data
-It is easier to convert data between different data types
-XML Schemas use XML Syntax
-Another great strength about XML Schemas is that they are written in XML:
+_Another great strength about XML Schemas is that they are written in XML:_
 
-You don't have to learn a new language
-You can use your XML editor to edit your Schema files
-You can use your XML parser to parse your Schema files
-You can manipulate your Schemas with the XML DOM
-You can transform your Schemas with XSLT
+1. You don't have to learn a new language.
+1. You can use your XML editor to edit your Schema files.
+1. You can use your XML parser to parse your Schema files.
+1. You can manipulate your Schemas with the XML DOM.
+1. You can transform your Schemas with XSLT.
 
 
 
