@@ -9,9 +9,14 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 
 # Table of Content
 
-1. [Introduction to XML](Introduction-to-XML)
-1. [Common XML Syntax](Common-XML-Syntax)
-1. [XML Elements](XML-Elements)
+1. [Introduction to XML](#Introduction-to-XML)
+1. [Common XML Syntax](#Common-XML-Syntax)
+1. [XML Elements](#XML-Elements)
+1. [XML Attributes](#XML-Attributes)
+1. [XML Namespaces](#XML-Namespaces)
+1. [XML Schemas](#XML-Schemas)
+1. [Back to top](#Back-to-top)
+
 
 # **Introduction to XML**
 * XML stands for Extensible Markup Language similar to HTML.
@@ -43,6 +48,7 @@ Pre-defined tags are used.|User-defined tags are used.
 It does not carry data, it just display it.|It carries data to and from the database.
 There are limited number of tags in HTML.|Any number of tags can be used, its extensible.
 In HTML, closing tags are not necessary.|In XML, closing tags are necessary.
+# Back to top
 
 ## Sample XML code
 
@@ -103,6 +109,7 @@ UTF-8 is the default encoding in XML.
 1. It is a very simple and straight forward to learn and code.
 
 ![xml syntax](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/XML%20syntax.jpg)
+# Back to top
 
 
 ## Syntax rules for XML declaration or XML Prolog:
@@ -180,7 +187,7 @@ Character|Entity|Unicode|Description|Standard
 <|`&lt;`|U+003C (60)|less than|XML 1.0
 `>`|`&gt;`|U+003E (62)|greater than|XML 1.0
 
-
+# Back to top
 
 ## **Syntax rules for XML elements**
 
@@ -189,6 +196,7 @@ Character|Entity|Unicode|Description|Standard
 1. It is also case sensitive i.e, the starting and closing element should be in the same case. For example `<to>….</to>` is correct but `<to>…..</To>` is not correct and it will prompt an error.
 
 # XML Attributes
+
 * Similar to HTML, XML elements can have attributes.
 * Attributes are used to store data related to a specific element.
 * XML attributed must be quoted either in 'single' or "double quotes".
@@ -213,6 +221,7 @@ XML elements are represented by a tags.|XML attribute values must be quoted.
 Element names must be alphabetic or numeric character.| XML standard specifies element may have define multiple attributes along with unique attribute name.
 
 # XML Namespaces
+
 _XML Namespaces provide a method to avoid element name conflicts._
 
 This XML carries HTML table information|This XML carries information about a table(furniture)
@@ -239,6 +248,8 @@ Using prefix h|Using prefix f
 1. Each and every prefix name is associated with one URI.
 1. Prefix name associated with the same URI are in the same namespace.
 1. Full qualified name including prefix, colon is called the XML qualified name.
+
+# Back to top
 
 xmlns:prefix="URI"
 
@@ -301,6 +312,7 @@ _The namespace declaration Syntax: xmlns:prefix_name="URI"._
   </res:cv>
 
 </s:student>
+# Back to top
 
 # XML Schemas
 
@@ -373,7 +385,7 @@ _Another great strength about XML Schemas is that they are written in XML:_
 1. You can manipulate your Schemas with the XML DOM.
 1. You can transform your Schemas with XSLT.
 
-
+# Back to top
 
 
 
