@@ -9,6 +9,9 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 
 # Table of Content
 
+1. [Introduction to XML](Introduction-to-XML)
+1. [Common XML Syntax](Common-XML-Syntax)
+1. [XML Elements](XML-Elements)
 
 # **Introduction to XML**
 * XML stands for Extensible Markup Language similar to HTML.
