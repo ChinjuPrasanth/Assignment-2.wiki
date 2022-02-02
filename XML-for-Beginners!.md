@@ -15,7 +15,6 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 1. [XML Attributes](#XML-Attributes)
 1. [XML Namespaces](#XML-Namespaces)
 1. [XML Schemas](#XML-Schemas)
-1. [Back to top](#Back-to-top)
 
 
 # **Introduction to XML**
@@ -25,7 +24,7 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 * XML tags identify the data and are used to store and organize the data, rather than specifying how to display it like HTML tags, which are used to display data.
 
 **Three important characteristics of XML are:**
-1. **XML is extensible**- It allows to create self-descriptive tag, or language, that suits to the application.
+1. **XML is extensible-** It allows to create self-descriptive tag, or language, that suits to the application.
 1. **XML carries the data, does not present it**- It allows to store the data irrespective of how it will be presented.
 1. **XML is public standard**- XML was developed by an organization called the W3C and is available as an open standard.
 
@@ -48,7 +47,7 @@ Pre-defined tags are used.|User-defined tags are used.
 It does not carry data, it just display it.|It carries data to and from the database.
 There are limited number of tags in HTML.|Any number of tags can be used, its extensible.
 In HTML, closing tags are not necessary.|In XML, closing tags are necessary.
-# Back to top
+
 
 ## Sample XML code
 
@@ -109,7 +108,6 @@ UTF-8 is the default encoding in XML.
 1. It is a very simple and straight forward to learn and code.
 
 ![xml syntax](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/XML%20syntax.jpg)
-# Back to top
 
 
 ## Syntax rules for XML declaration or XML Prolog:
@@ -187,7 +185,6 @@ Character|Entity|Unicode|Description|Standard
 <|`&lt;`|U+003C (60)|less than|XML 1.0
 `>`|`&gt;`|U+003E (62)|greater than|XML 1.0
 
-# Back to top
 
 ## **Syntax rules for XML elements**
 
@@ -249,7 +246,6 @@ Using prefix h|Using prefix f
 1. Prefix name associated with the same URI are in the same namespace.
 1. Full qualified name including prefix, colon is called the XML qualified name.
 
-# Back to top
 
 xmlns:prefix="URI"
 
@@ -312,7 +308,6 @@ _The namespace declaration Syntax: xmlns:prefix_name="URI"._
   </res:cv>
 
 </s:student>
-# Back to top
 
 # XML Schemas
 
@@ -385,7 +380,7 @@ _Another great strength about XML Schemas is that they are written in XML:_
 1. You can manipulate your Schemas with the XML DOM.
 1. You can transform your Schemas with XSLT.
 
-# Back to top
+
 
 
 
