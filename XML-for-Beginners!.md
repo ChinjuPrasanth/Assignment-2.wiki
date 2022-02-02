@@ -36,6 +36,8 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 1. XML can easily be merged with style sheets to create almost any desired output.
 1. Virtually, any type of data can be expressed as an XML document.
 
+[Back to top](#Introduction-to-XML)
+
 ## **Difference between XML and HTML**
 
 HTML|XML
@@ -79,6 +81,8 @@ _The above code describes as below:_
 * The terms parent, child, and sibling are used to describe the relationships between elements.
 * Parents have children. Children have parents. 
 * Siblings are children on the same level (brothers and sisters).
+
+[Back to top](#Difference-between-XML-and-HTML)
 
 ## XML Encoding
 
@@ -128,6 +132,8 @@ Below is the explanation of each point:
 `<to>Marry</to>`
 `<from>Genefer</from>`
 </note>
+
+[Back to top](#Common-XML-Syntax)
 
 # XML Elements
 
@@ -192,6 +198,8 @@ Character|Entity|Unicode|Description|Standard
 1. The elements in XML should be nested properly otherwise it will show an error. For example `<to><from>Geeks</from></to>` is nested correctly but `<to><from>Geeks</to></from>` is wrong because if `<from>` is opened inside the` <to>` element then this should also end inside of the `</to>` element.
 1. It is also case sensitive i.e, the starting and closing element should be in the same case. For example `<to>….</to>` is correct but `<to>…..</To>` is not correct and it will prompt an error.
 
+[Back to top](#Introduction-to-XML)
+
 # XML Attributes
 
 * Similar to HTML, XML elements can have attributes.
@@ -217,6 +225,8 @@ Every document must have a one top level element called root element.| XML eleme
 XML elements are represented by a tags.|XML attribute values must be quoted.
 Element names must be alphabetic or numeric character.| XML standard specifies element may have define multiple attributes along with unique attribute name.
 
+[Back to top](#XML-Attributes)
+
 # XML Namespaces
 
 _XML Namespaces provide a method to avoid element name conflicts._
@@ -237,6 +247,7 @@ Using prefix h|Using prefix f
 <h:td>Apples</h:td>|<f:width>80</f:width>
 </h:tr>|<f:length>120M</f:length>
 <h:/table|<f:/table>
+
 * When using prefix in XML, a **namespaces** for the prefix must be defined.
 * The namespace can be defined by an **xmlns** attribute in the start tag of an element.
 * _The namespace declaration has the following syntax:_
@@ -309,6 +320,8 @@ _The namespace declaration Syntax: xmlns:prefix_name="URI"._
 
 </s:student>
 
+[Back to top](#XML-Attributes)
+
 # XML Schemas
 
 1. Just like DTD (Document Type Definition), XML Schema describes the structure of an XML document.
@@ -380,7 +393,7 @@ _Another great strength about XML Schemas is that they are written in XML:_
 1. You can manipulate your Schemas with the XML DOM.
 1. You can transform your Schemas with XSLT.
 
-
+[Back to top](#XML Tutorial-for-Beginners)
 
 
 
