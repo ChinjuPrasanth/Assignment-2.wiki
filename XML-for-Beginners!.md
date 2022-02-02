@@ -18,17 +18,20 @@ _XML commenced in the year 1996 and was first published in the year 1998. World 
 
 
 # **Introduction to XML**
+
 * XML stands for Extensible Markup Language similar to HTML.
 * XML was designed to store and transport data.
 * The XML was designed to be both human-and machine-readable.
 * XML tags identify the data and are used to store and organize the data, rather than specifying how to display it like HTML tags, which are used to display data.
 
 **Three important characteristics of XML are:**
+
 1. **XML is extensible-** It allows to create self-descriptive tag, or language, that suits to the application.
 1. **XML carries the data, does not present it**- It allows to store the data irrespective of how it will be presented.
 1. **XML is public standard**- XML was developed by an organization called the W3C and is available as an open standard.
 
 ## XML Usage
+
 1. XML can work behind the scene to simplify the creation of HTML documents for large web sites.
 1. It can be used to exchange the information between organizations and systems.
 1. It can be used for offloading and reloading of databases.
@@ -68,6 +71,7 @@ In HTML, closing tags are not necessary.|In XML, closing tags are necessary.
 ![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20html%20code.jpg)
 
 # XML Tree Structure
+
 ![XML Tree Structure](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/xml%20tree%20structure.jpg)
 _The above image represents as follows:_
 1. XML documents are created as **element trees.**
@@ -183,6 +187,7 @@ Below is a complete XML document to discuss each component in detail.
 `<emp_info>employee number &lt; 15 </emp_info>   <!-- Valid -->`
 
 _XML specification defines five predefined entities represent special characters as follows:_
+
 Character|Entity|Unicode|Description|Standard
 ---|---|---|---|---
 "|`&quot;`|U+0022 (34)|Double quotation|XML 1.0
@@ -240,6 +245,7 @@ This XML carries HTML table information|This XML carries information about a tab
 `</table>`|`</table>`
 
 **The name conflicts can be solved using "prefix"**
+
 Using prefix h|Using prefix f
 ---|---
 <h:table>|<f:table>
@@ -250,7 +256,9 @@ Using prefix h|Using prefix f
 
 * When using prefix in XML, a **namespaces** for the prefix must be defined.
 * The namespace can be defined by an **xmlns** attribute in the start tag of an element.
+
 * _The namespace declaration has the following syntax:_
+
 1. Elements and attributes name along with namespace have exactly one colon.
 1. Colon before text prefix name and colon after text element or attribute name.
 1. Each and every prefix name is associated with one URI.
@@ -356,13 +364,13 @@ _XML Schema is an XML-based alternative to DTD._
 
 The Schema above is interpreted like this:
 
-* `<xs:element name="note">` defines the element called "note"
-* `<xs:complexType>` the "note" element is a complex type
-* `<xs:sequence>` the complex type is a sequence of elements
-* `<xs:element name="to" type="xs:string"> `the element "to" is of type string (text)
-* `<xs:element name="from" type="xs:string">` the element "from" is of type string
-* `<xs:element name="heading" type="xs:string"> `the element "heading" is of type string
-* `<xs:element name="body" type="xs:string">` the element "body" is of type string
+* `<xs:element name="note">` **defines the element called "note"**
+* `<xs:complexType>` the "note" **element is a complex type**
+* `<xs:sequence>` **the complex type is a sequence of elements**
+* `<xs:element name="to" type="xs:string"> `**the element "to" is of type string (text)**
+* `<xs:element name="from" type="xs:string">` **the element "from" is of type string**
+* `<xs:element name="heading" type="xs:string"> `**the element "heading" is of type string**
+* `<xs:element name="body" type="xs:string">` **the element "body" is of type string**
 
 ## XML Schemas are more powerful than DTD.
 
@@ -372,26 +380,25 @@ The Schema above is interpreted like this:
 
 ### Why Use an XML Schema?
 
-1. With XML Schema, your XML files can carry a description of its own format.
-1. With XML Schema, independent groups of people can agree on a standard for interchanging data.
-1. With XML Schema, you can verify data.
+1. The XML files can carry a description of its own format with the use of XML schema.
+1. Independent groups of people can agree on a standard for interchanging data.
+1. Verifying data.
 1. XML Schemas Support Data Types.
 
 _One of the greatest strengths of XML Schemas is the support for data types:_
 
-1. It is easier to describe document content.
-1. It is easier to define restrictions on data.
-1. It is easier to validate the correctness of data.
-1. It is easier to convert data between different data types.
-1. XML Schemas use XML Syntax.
+1. Easy to describe document content.
+1. Easy to define restrictions on data.
+1. Easy to validate the correctness of data.
+1. Easy to convert data between different data types.
+1. XML Schemas are using XML Syntax.
 
 _Another great strength about XML Schemas is that they are written in XML:_
 
-1. You don't have to learn a new language.
-1. You can use your XML editor to edit your Schema files.
-1. You can use your XML parser to parse your Schema files.
-1. You can manipulate your Schemas with the XML DOM.
-1. You can transform your Schemas with XSLT.
+1. No need of learning a new language.
+1. XML editor can be used to edit your Schema files.
+1. Manipulate your Schemas with the help of XML DOM.
+1. Transform your Schemas with the use of XSLT.
 
 [Back to top](#XML Tutorial-for-Beginners)
 
