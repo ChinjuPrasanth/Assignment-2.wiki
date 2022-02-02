@@ -70,10 +70,14 @@ In HTML, closing tags are not necessary.|In XML, closing tags are necessary.
 
 ![Sample Output](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/output%20of%20html%20code.jpg)
 
+[Back to top](#Difference-between-XML-and-HTML)
+
 # XML Tree Structure
 
 ![XML Tree Structure](https://github.com/ChinjuPrasanth/Assignment-2/blob/main/xml%20tree%20structure.jpg)
+
 _The above image represents as follows:_
+
 1. XML documents are created as **element trees.**
 1. An XML tree begins with **root elements** and branches from the root to **child elements.**
 1. All elements can have **sub elements.**
@@ -120,18 +124,21 @@ UTF-8 is the default encoding in XML.
 
 ## Syntax rules for XML declaration or XML Prolog:
 
-Below is the explanation of each point:
+The syntax for XML declaration is as follows:
 
-`<?xml version="1.0" encoding="UTF-8"?>`
+**`<?xml version="1.0" encoding="UTF-8"?>`**
 
-1. This line is called** XML Prolog or XML declaration**.
-1. This line is optional i.e, it can be either used or not in an XML document. However, it should be the very first line if used.
-1. The version=”1.0″ is the version of the XML currently used. There are various versions of XML available.
-1. The encoding=”UTF-8″ specifies the character encoding used while writing an XML document, Its default value is “UTF-8”.
-1. This declaration is case sensitive for example **“xml”** should must be in lower case in .
-1. **All XML elements must have a **opening tag and a closing tag**. For example, `<p>This is a paragraph</p>`.**
-1. **XML tags are **case-sensitive**. For Example: The tag `<Hello>` is different from the tag `<hello>`.**
+_The line of code is explained below:_
+
+1. The first line appearing on the XML editor is  called **XML Prolog or XML declaration**.
+1. The XML declaration line is optional i.e, it can be either used or not in an XML document. However, it should be the very first line if used.
+1. The **version=”1.0″** is the version of the XML currently used. There are various versions of XML available.
+1. The **encoding=”UTF-8″** specifies the character encoding used while writing an XML document, Its default value is “UTF-8”.
+1. This declaration is **case sensitive** for example **“xml”** should must be in lower case only.
+1. **All XML elements must have an **opening tag and a closing tag**. For example, `<p>This is a paragraph</p>`.**
+1. **XML tags are **case-sensitive**. For Example: The tag **`<Hello>`** is different from the tag **`<hello>`**.**
 1. **XML attribute values must be quoted**
+
 `<note date="02/02/2022>`
 `<to>Marry</to>`
 `<from>Genefer</from>`
@@ -141,14 +148,17 @@ Below is the explanation of each point:
 
 # XML Elements
 
-* An XML element is everything from (including) the element's start tag to (including) the element's end tag.
+* An XML element is everything including from the element's start tag to the end tag.
+
 _An element can contain:_
+
 * Text
 * Attributes
 * Other elements
 * or a mix of the above
 
 *  HTML elements may  not be properly nested.
+
 **For example**: In HTML, the elements may not be nested properly but it will not cause errors.
 
 `<b><i>This is a bold and italic text format</b></i>`
@@ -161,7 +171,8 @@ _From the above example, "Properly nested" simply means that since the `<i>` ele
 ## **Syntax rules for Root Element**
 
 * Every XML files should have one or more Root elements to avoid error.
-Below is a complete XML document to discuss each component in detail.
+
+_Below is a complete XML document to discuss each component in detail:_
 
 `<?xml version="1.0" encoding="UTF-8"?>`
 
@@ -177,7 +188,8 @@ Below is a complete XML document to discuss each component in detail.
 
 `</message>`
 
-1. In the above example the Root element is `<message>` and all the remaining elements `<to>`, `<from>` etc is the child element and reside within the root element.
+1. From the above example the Root element is `<message>` and all the remaining elements `<to>`, `<from>` etc is the child element and reside within the root element.
+
 1. It is case sensitive.
 1. To write comment in XML is similar to a HTML, `<!-- This is a comment text -->`
 1. In XML special character have some special meaning similar to a HTML.
@@ -199,16 +211,19 @@ Character|Entity|Unicode|Description|Standard
 
 ## **Syntax rules for XML elements**
 
-1. The XML element should have a closing element for example `<text category = “message”>Hi</text>` is correct but <`text category = “message”>Hi` is not correct because it does not contain the closing element and it will show an error and vice-versa.
-1. The elements in XML should be nested properly otherwise it will show an error. For example `<to><from>Geeks</from></to>` is nested correctly but `<to><from>Geeks</to></from>` is wrong because if `<from>` is opened inside the` <to>` element then this should also end inside of the `</to>` element.
-1. It is also case sensitive i.e, the starting and closing element should be in the same case. For example `<to>….</to>` is correct but `<to>…..</To>` is not correct and it will prompt an error.
+1. The XML element should have a closing element.
+For example `<text category = “message”>Hi</text>` is correct but <`text category = “message”>Hi` is not correct because it does not contain the closing element and it will show an error and vice-versa.
+1. The elements in XML should be nested properly otherwise it will show an error. 
+For example `<to><from>Geeks</from></to>` is nested correctly but `<to><from>Geeks</to></from>` is wrong because if `<from>` is opened inside the` <to>` element then this should also end inside of the `</to>` element.
+1. It is also case sensitive i.e, the starting and closing element should be in the same case. 
+For example `<to>….</to>` is correct but `<to>…..</To>` is not correct and it will prompt an error.
 
 [Back to top](#Introduction-to-XML)
 
 # XML Attributes
 
-* Similar to HTML, XML elements can have attributes.
 * Attributes are used to store data related to a specific element.
+* Similar to HTML, XML elements can have attributes.
 * XML attributed must be quoted either in 'single' or "double quotes".
 For example: A person's education can be specified using the `<person>` element as `<person>education="degree"</person` or `<person education='degree'>`
 
@@ -227,8 +242,8 @@ There are some rules that should be followed while creating an attribute:
 XML Elements|XML Attributes
 ---|---|
 Every document must have a one top level element called root element.| XML element can have attributes for identify elements.
-XML elements are represented by a tags.|XML attribute values must be quoted.
-Element names must be alphabetic or numeric character.| XML standard specifies element may have define multiple attributes along with unique attribute name.
+XML elements are represented by tags.|XML attribute values must be quoted.
+Element names must be alphabetic or numeric character.| XML standard specifies element, may have multiple attributes along with unique attribute name.
 
 [Back to top](#XML-Attributes)
 
@@ -249,9 +264,9 @@ This XML carries HTML table information|This XML carries information about a tab
 Using prefix h|Using prefix f
 ---|---
 <h:table>|<f:table>
-<h:tr>|<f:name>African Coffee Table</f:name>
+<h:tr>|<f:name>Coffee Table</f:name>
 <h:td>Apples</h:td>|<f:width>80</f:width>
-</h:tr>|<f:length>120M</f:length>
+</h:tr>|<f:length>120</f:length>
 <h:/table|<f:/table>
 
 * When using prefix in XML, a **namespaces** for the prefix must be defined.
@@ -263,7 +278,7 @@ Using prefix h|Using prefix f
 1. Colon before text prefix name and colon after text element or attribute name.
 1. Each and every prefix name is associated with one URI.
 1. Prefix name associated with the same URI are in the same namespace.
-1. Full qualified name including prefix, colon is called the XML qualified name.
+1. Full qualified name including prefix, colon is called the **XML qualified name**.
 
 
 xmlns:prefix="URI"
@@ -282,7 +297,7 @@ xmlns:prefix="URI"
 
 `<f:table xmlns:f="https://www.w3schools.com/furniture">`
 
-`<f:name>African Coffee Table</f:name>`
+`<f:name>Coffee Table</f:name>`
 
 `<f:width>80</f:width>`
 
@@ -310,7 +325,7 @@ _The namespace declaration Syntax: xmlns:prefix_name="URI"._
 
   <r:result>
 
-    <r:name>Opal Kole</r:name>
+    <r:name>Kevin</r:name>
 
     <r:sgpa>8.1</r:sgpa>  
 
@@ -320,7 +335,7 @@ _The namespace declaration Syntax: xmlns:prefix_name="URI"._
 
   <res:cv>
 
-    <res:name>Opal Kole</res:name>  
+    <res:name>Kevin</res:name>  
 
     <res:cgpa>8.4</res:cgpa>    
 
@@ -400,7 +415,7 @@ _Another great strength about XML Schemas is that they are written in XML:_
 1. Manipulate your Schemas with the help of XML DOM.
 1. Transform your Schemas with the use of XSLT.
 
-[Back to top](#XML Tutorial-for-Beginners)
+[Back to top](#XML-Tutorial-for-Beginners)
 
 
 
