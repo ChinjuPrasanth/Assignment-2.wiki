@@ -95,7 +95,7 @@ _The above code describes as below:_
 ## XML Encoding
 
 1. Encoding is the conversion of Unicode characters to their binary representation. 
-1. UTF is use for XML encoding. UTF stands for Universal Transformation Format.
+1. UTF is used for XML encoding. **UTF** stands for **Universal Transformation Format**.
 
 _Mainly, there are two types of UTF encoding._
 
@@ -139,10 +139,13 @@ _The line of code is explained below:_
 1. **XML tags are **case-sensitive**. For Example: The tag **`<Hello>`** is different from the tag **`<hello>`**.**
 1. **XML attribute values must be quoted**
 
-`<note date="02/02/2022>`
-`<to>Marry</to>`
-`<from>Genefer</from>`
-</note>
+`<message date="02/02/2022">`
+
+`<to>Kavitha</to>`
+
+`<from>Niharika</from>`
+
+`</message>`
 
 [Back to top](#Common-XML-Syntax)
 
@@ -157,7 +160,7 @@ _An element can contain:_
 * Other elements
 * or a mix of the above
 
-*  HTML elements may  not be properly nested.
+*  HTML elements are not properly nested.
 
 **For example**: In HTML, the elements may not be nested properly but it will not cause errors.
 
@@ -176,27 +179,29 @@ _Below is a complete XML document to discuss each component in detail:_
 
 `<?xml version="1.0" encoding="UTF-8"?>`
 
-`<message>`
+`<parents>`
 
-   `<to>Students</to>`
+   `<to>Son</to>`
 
-   `<from>Teacher</from>`
+   `<from>Father</from>`
 
-   `<subject>Regarding assignment submission</subject>`
+   `<subject>Regarding the confirmation of train tickets</subject>`
 
-   `<text>All students will have to submit assignment by tomorrow.</text>`
+   `<text>Kindly send me the confirmation email to my mail id</text>`
 
-`</message>`
+`</parents>`
 
-1. From the above example the Root element is `<message>` and all the remaining elements `<to>`, `<from>` etc is the child element and reside within the root element.
-
+1. From the above example the Root element is `<parent>` and all the remaining elements `<to>`, `<from>` etc is the child element and reside within the root element.
 1. It is case sensitive.
 1. To write comment in XML is similar to a HTML, `<!-- This is a comment text -->`
 1. In XML special character have some special meaning similar to a HTML.
-1. To use < sign or > sign inside XML element, It'll generate a error because document parse interprets assume it's start new element.
 1. For avoiding this error use entity character instead of some special character (<, >).
 
 `<emp_info>employee number &lt; 15 </emp_info>   <!-- Valid -->`
+
+## Entity References
+
+* References starts with & and ends with ;.
 
 _XML specification defines five predefined entities represent special characters as follows:_
 
@@ -208,6 +213,13 @@ Character|Entity|Unicode|Description|Standard
 <|`&lt;`|U+003C (60)|less than|XML 1.0
 `>`|`&gt;`|U+003E (62)|greater than|XML 1.0
 
+Entity References|Character References
+---|---
+Type &amp; for &|Type &#97; for a
+&lt; for <|&#65; for A
+&gt; for >|&#90; for z
+&quot; for "|&#50; for 2
+&apos; for '|&#57 for 9
 
 ## **Syntax rules for XML elements**
 
@@ -218,14 +230,32 @@ For example `<to><from>Geeks</from></to>` is nested correctly but `<to><from>Gee
 1. It is also case sensitive i.e, the starting and closing element should be in the same case. 
 For example `<to>….</to>` is correct but `<to>…..</To>` is not correct and it will prompt an error.
 
+## XML Comments
+A comment is used to leave a note or to temporarily edit out a portion of XML code.
+
+**Syntax for writing comment is: <!----Type comment--->**
+
+1. comment can be placed anywhere except inside a tag and at the top or beginning of XML code.
+1. It may not be nested one inside the another.
+1. It is necessary to close the first comment before opening the next.
+
 [Back to top](#Introduction-to-XML)
 
 # XML Attributes
 
 * Attributes are used to store data related to a specific element.
+1. It consists of a name and a value separated by an equal sign.
+
+For Example: <book name="Life is a journey">
+
+1. Attribute is placed within the start tag only, after the name of the element, after a white space ---no comma, semicolon etc.
+1. **Attribute names**- not within quotation mark (Case sensitive).
+1. **Attribute value**- always within quotation (single or double).
+1. Only one value for the same attribute in the same start tag.
 * Similar to HTML, XML elements can have attributes.
 * XML attributed must be quoted either in 'single' or "double quotes".
-For example: A person's education can be specified using the `<person>` element as `<person>education="degree"</person` or `<person education='degree'>`
+
+**For example**: A person's education can be specified using the `<person>` element as `<person>education="degree"</person` or `<person education='degree'>`
 
 **Rules for creating an attribute**
 
@@ -254,7 +284,7 @@ _XML Namespaces provide a method to avoid element name conflicts._
 This XML carries HTML table information|This XML carries information about a table(furniture)
 ---|---
 `<table>`|`<table>`
-`<tr>`|`<name>African Coffee Table</name>`
+`<tr>`|`<name>Coffee Table</name>`
  `<td>Apples</td>`|`<width>80</width>`
 `</tr>`|`<length>120</length>`
 `</table>`|`</table>`
@@ -279,7 +309,6 @@ Using prefix h|Using prefix f
 1. Each and every prefix name is associated with one URI.
 1. Prefix name associated with the same URI are in the same namespace.
 1. Full qualified name including prefix, colon is called the **XML qualified name**.
-
 
 xmlns:prefix="URI"
 
