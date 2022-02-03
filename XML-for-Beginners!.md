@@ -422,7 +422,7 @@ The Schema above is interpreted like this:
 * They are extensible to additions and they support data types.
 * XML Schemas support namespaces.
 
-### Why Use an XML Schema?
+### Use of XML Schema
 
 1. The XML files can carry a description of its own format with the use of XML schema.
 1. Independent groups of people can agree on a standard for interchanging data.
